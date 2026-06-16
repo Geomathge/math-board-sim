@@ -1,0 +1,6 @@
+{
+  "name": "მათემატიკის ელექტრონული დაფა",
+  "description": "ინტერაქტიული მათემატიკური დაფა და საგანმანათლებლო პლატფორმა შეკრების, გამოკლების, გამრავლებისა და გაყოფის შესასწავლად.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
